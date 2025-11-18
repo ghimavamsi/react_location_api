@@ -5,19 +5,19 @@ interface LocationData {
   lon: number;
 }
 
-interface NominatimResponse {
-  display_name: string;
-  address: {
-    house_number?: string;
-    road?: string;
-    suburb?: string;
-    neighbourhood?: string;
-    city?: string;
-    state?: string;
-    postcode?: string;
-    country?: string;
-  };
-}
+// interface NominatimResponse {
+//   display_name: string;
+//   address: {
+//     house_number?: string;
+//     road?: string;
+//     suburb?: string;
+//     neighbourhood?: string;
+//     city?: string;
+//     state?: string;
+//     postcode?: string;
+//     country?: string;
+//   };
+// }
 
 const Contact = () => {
   const [location, setLocation] = useState<LocationData | null>(null);
